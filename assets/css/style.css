@@ -1,0 +1,114 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Devanagari:wght@100;200;300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+
+:root{
+    --defaultfz:16px;
+    --pricolor: #618264;
+    --htcolor:#000E01;
+    --hovercolor:#79AC78;
+    --ffa:"IBM Plex Sans Devanagari", sans-serif;
+    --ffb:"Inter", sans-serif;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    overflow-y: hidden;
+}
+
+html{
+    font-size: var(--defaultfz);
+}
+
+body{
+    margin: 1.5rem 3rem;
+    background:transparent;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header a{
+    text-decoration: none;
+    color: var(--htcolor);
+    font-family: var(--ffa);
+}
+
+.liste{
+    display: flex;
+    gap: 5rem;
+}
+
+a:hover{
+    color: var(--hovercolor);
+    text-decoration: underline;
+}
+
+button{
+    width: 8rem;
+    border: 1 solid;
+    border-radius: 5rem;
+    background: var(--pricolor);
+   }
+
+.bouton .bouton_text{
+    font-size: 1rem;
+        padding: .5rem;
+        font-family: var(--ffb);
+        color: #FFF;
+}
+
+.menu{
+    display: none;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media only screen and ( max-width: 820px){
+    header a{
+        display: none;
+    }
+
+    .menu{
+        display: block;
+        font-size: 4rem;
+    }
+
+}
+
+@media only screen and (max-width:500px) {
+    button{
+        display: none;
+    }
+}
